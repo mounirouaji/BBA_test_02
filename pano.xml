@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="6.1.9" apprev="17985" start="node31">
+  <panorama id="node31">
+    <input levelbias="0.400" cylinder="1" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0.5" levelingpitch="0" width="3840" overlap="1" flat="1" height="2160">
+      <level predecode="0" width="3840" preload="0" height="2160"/>
+      <level predecode="0" width="1920" preload="0" height="1080"/>
+      <level predecode="0" width="960" preload="0" height="540"/>
+      <level predecode="1" width="480" preload="1" height="270"/>
+      <preview color="0x808080"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-4.8517" pan="0" fov="83.0914"/>
+      <flyin projection="9" tilt="-90" pan="0" fov="170"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="120"/>
+    </view>
+    <userdata datetime="2026" author="" tags="Photos_360" nodeid="node31" copyright="" latitude="50.208500" longitude="-66.391829" title="Home Page" source="" customnodeid="" comment="" description="" info="" altitude="-19.38" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_01" distance="722928" url="{node11}" skinid="ht_node" title="Photo 1" tilt="-5.77" description="" target="" pan="-343.67"/>
+      <hotspot id="Photo 4" distance="722916" url="{node9}" use3D="0" customimagewidth="92" customimage="media/bouton_photo_04.png" skinid="ht_node" title="Photo 4" distance3D="525.782" tilt="2.8" description="" target="" pan="-13.45" fov="10" customimageheight="125"/>
+      <hotspot id="Photo 2" distance="722938" url="{node3}" use3D="0" customimagewidth="92" customimage="media/bouton_photo_02.png" skinid="ht_node" title="Photo 2" distance3D="525.782" tilt="-3.3" description="" target="" pan="-47.25" fov="10" customimageheight="125"/>
+      <hotspot id="Photo 1" distance="722928" url="{node11}" use3D="0" customimagewidth="92" customimage="media/bouton_photo_01.png" skinid="ht_node" title="Photo 1" distance3D="525.782" tilt="7.02" description="" target="" pan="-49.22" fov="10" customimageheight="125"/>
+      <hotspot id="Photo 5" distance="948242" url="{node32}" use3D="0" customimagewidth="92" customimage="media/bouton_photo_05.png" skinid="ht_node" title="Photo 5" distance3D="525.782" tilt="5.93" description="" target="" pan="0.74" fov="10" customimageheight="125"/>
+      <hotspot id="Photo 6" distance="948284" url="{node33}" use3D="0" customimagewidth="92" customimage="media/bouton_photo_06.png" skinid="ht_node" title="Photo 6" distance3D="525.782" tilt="12.97" description="" target="" pan="-3.71" fov="10" customimageheight="125"/>
+      <hotspot id="Photo 7" distance="948295" url="{node35}" use3D="0" customimagewidth="92" customimage="media/bouton_photo_07.png" skinid="ht_node" title="Photo 7" distance3D="525.782" tilt="16.17" description="" target="" pan="-13.03" fov="10" customimageheight="125"/>
+      <hotspot id="Photo 3" distance="722932" url="{node7}" use3D="0" customimagewidth="92" customimage="media/bouton_photo_03.png" skinid="ht_node" title="Photo 3" distance3D="525.782" tilt="2.87" description="" target="" pan="-31.24" fov="10" customimageheight="125"/>
+      <hotspot id="Photo 5" url="{node31}" use3D="0" customimagewidth="100" customimage="media/homeP.png" skinid="ht_node" title="Home Page" distance3D="571.503" tilt="-32.6" description="" target="" pan="52.33" fov="10" customimageheight="17"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="500" overlap="1" height="500">
+      <level predecode="1" width="500" preload="1" height="500"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-1.9556" pan="151.64" fov="83.0914"/>
+      <flyin projection="9" tilt="-90" pan="0" fov="168"/>
+      <min tilt="-90" pan="0" fov="1"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="118"/>
+    </view>
+    <userdata datetime="2026" author="" tags="200810_GoPro_MAX_ph360" nodeid="node11" copyright="" latitude="45.564252" longitude="-73.187216" title="Photo 1" source="" customnodeid="" comment="" description="" info="" altitude="18.80" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_06" distance="694236" url="{node33}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 6" distance3D="234.316" tilt="-14.08" description="" target="" pan="-123.58" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_07" distance="694282" url="{node35}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 7" distance3D="234.316" tilt="-21.55" description="" target="" pan="-123.51" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_03" distance="25.2898" url="{node7}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 3" distance3D="234.316" tilt="-30.38" description="" target="" pan="-91.33" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_02" distance="69.3284" url="{node3}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 2" distance3D="234.316" tilt="-32.67" description="" target="" pan="-27.3" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_04" distance="12.7521" url="{node9}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 4" distance3D="234.316" tilt="-16.97" description="" target="" pan="-96.43" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_05" distance="694244" url="{node32}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 5" distance3D="234.316" tilt="-13.11" description="" target="" pan="-105.61" fov="10" customimageheight="40"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="500" overlap="1" height="500">
+      <level predecode="1" width="500" preload="1" height="500"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-8.49989" pan="-98.01" fov="81.09"/>
+      <flyin projection="4" tilt="-3.82" pan="28.46" fov="70"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="120"/>
+    </view>
+    <userdata datetime="2026" author="" tags="200810_GoPro_MAX_ph360" nodeid="node3" copyright="" latitude="45.564602" longitude="-73.187953" title="Photo 2" source="" customnodeid="" comment="" description="" info="" altitude="46.43" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_01" distance="69.3284" url="{node11}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 1" distance3D="234.316" tilt="-45.85" description="" target="" pan="-229.11" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_02" url="{node3}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 2" distance3D="234.316" tilt="-74.66" description="" target="" pan="-293.35" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_03" distance="93.8098" url="{node7}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 3" distance3D="234.316" tilt="-35.08" description="" target="" pan="-142.12" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_04" distance="76.3098" url="{node9}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 4" distance3D="234.316" tilt="-21" description="" target="" pan="-123.41" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_05" distance="694176" url="{node32}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 5" distance3D="234.316" tilt="-13.72" description="" target="" pan="-125.63" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_06" distance="694169" url="{node33}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 6" distance3D="234.316" tilt="-10.69" description="" target="" pan="-145.94" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_07" distance="694215" url="{node35}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 7" distance3D="234.316" tilt="-16.91" description="" target="" pan="-153.69" fov="10" customimageheight="40"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="500" overlap="1" height="500">
+      <level predecode="1" width="500" preload="1" height="500"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-5.93093" pan="50.2306" fov="83.0914"/>
+      <flyin projection="4" tilt="-5.91" pan="-179.67" fov="70"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="120"/>
+    </view>
+    <userdata datetime="2026" author="" tags="#hasGps|#hasPointHS|#panoEqui|200810_GoPro_MAX_ph360|Photos_360" nodeid="node7" copyright="" latitude="45.564075" longitude="-73.187012" title="Photo 3" source="" customnodeid="" comment="" description="" info="" altitude="44.26" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_01" distance="25.2898" url="{node11}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 1" distance3D="234.316" tilt="-35.54" description="" target="" pan="-267.08" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_02" distance="93.8098" url="{node3}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 2" distance3D="234.316" tilt="-36.06" description="" target="" pan="-303.91" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_03" url="{node7}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 3" distance3D="234.316" tilt="-68.92" description="" target="" pan="-179.48" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_04" distance="25.8609" url="{node9}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 4" distance3D="234.316" tilt="-34.5" description="" target="" pan="-118.71" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_05" distance="694269" url="{node32}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 5" distance3D="234.316" tilt="-17.7" description="" target="" pan="-122.82" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_06" distance="694261" url="{node33}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 6" distance3D="234.316" tilt="-15.83" description="" target="" pan="-147.91" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_07" distance="694308" url="{node35}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 7" distance3D="234.316" tilt="-23.35" description="" target="" pan="-157.78" fov="10" customimageheight="40"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node9">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="1" levelingpitch="0" width="500" overlap="1" height="500">
+      <level predecode="1" width="500" preload="1" height="500"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-10.4026" pan="-13.2746" fov="83.0914"/>
+      <flyin projection="9" tilt="-90" pan="0" fov="170"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="120"/>
+    </view>
+    <userdata datetime="2026" author="" tags="200810_GoPro_MAX_ph360" nodeid="node9" copyright="" latitude="45.564304" longitude="-73.187070" title="Photo 4" source="" customnodeid="" comment="" description="" info="" altitude="12.34" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_01" distance="12.7521" url="{node11}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 1" distance3D="234.316" tilt="-19.7" description="" target="" pan="-286.51" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_02" distance="76.3098" url="{node3}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 2" distance3D="234.316" tilt="-13.6" description="" target="" pan="-307.19" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_03" distance="25.8609" url="{node7}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 3" distance3D="234.316" tilt="-32.87" description="" target="" pan="-297.64" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_04" url="{node9}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 4" distance3D="234.316" tilt="-58.02" description="" target="" pan="-255.31" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_05" distance="694247" url="{node32}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 5" distance3D="234.316" tilt="-44.28" description="" target="" pan="-113.11" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_06" distance="694239" url="{node33}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 6" distance3D="234.316" tilt="-25.59" description="" target="" pan="-169.35" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_07" distance="694286" url="{node35}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 7" distance3D="234.316" tilt="-35.07" description="" target="" pan="-206.46" fov="10" customimageheight="40"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node32">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="500" overlap="1" height="500">
+      <level predecode="1" width="500" preload="1" height="500"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-9.28283" pan="51.6599" fov="83.0914"/>
+      <flyin projection="9" tilt="-90" pan="0" fov="170"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="120"/>
+    </view>
+    <userdata datetime="2026" author="" tags="Photos_360_New" nodeid="node32" copyright="" latitude="50.021203" longitude="-79.704926" title="Photo 5" source="" customnodeid="" comment="" description="" info="" altitude="324.58" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_06" distance="63.0377" url="{node33}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 6" distance3D="234.316" tilt="-35.12" description="" target="" pan="-203.3" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_07" distance="53.7309" url="{node35}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 7" distance3D="234.316" tilt="-21.63" description="" target="" pan="-272.6" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_04" distance="694247" url="{node9}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 4" distance3D="234.316" tilt="-39.52" description="" target="" pan="-327.63" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_03" distance="694269" url="{node7}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 3" distance3D="234.316" tilt="-23.33" description="" target="" pan="-298.76" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_01" distance="694244" url="{node11}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 1" distance3D="234.316" tilt="-12.14" description="" target="" pan="-287.41" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_02" distance="694176" url="{node3}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 2" distance3D="234.316" tilt="-9.46" description="" target="" pan="-308.96" fov="10" customimageheight="40"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node33">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="500" overlap="1" height="500">
+      <level predecode="1" width="500" preload="1" height="500"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-9.42445" pan="41.7741" fov="83.0914"/>
+      <flyin projection="9" tilt="-90" pan="0" fov="170"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="120"/>
+    </view>
+    <userdata datetime="2026" author="" tags="Photos_360_New" nodeid="node33" copyright="" latitude="50.020745" longitude="-79.705446" title="Photo 6" source="" customnodeid="" comment="" description="" info="" altitude="324.68" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_07" distance="52.817" url="{node35}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 7" distance3D="234.316" tilt="-35.01" description="" target="" pan="-308.16" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_05" distance="63.0377" url="{node32}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 5" distance3D="234.316" tilt="-30.96" description="" target="" pan="-33.75" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_04" distance="694239" url="{node9}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 4" distance3D="234.316" tilt="-24.14" description="" target="" pan="2.51999" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_03" distance="694261" url="{node7}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 3" distance3D="234.316" tilt="-17.64" description="" target="" pan="-331.02" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_01" distance="694236" url="{node11}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 1" distance3D="234.316" tilt="-16.79" description="" target="" pan="-310.03" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_02" distance="694169" url="{node3}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 2" distance3D="234.316" tilt="-10.38" description="" target="" pan="-324.94" fov="10" customimageheight="40"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node35">
+    <input levelbias="0.400" leveltilesize="510" levelbiashidpi="1.000" leveltileurl="tiles/node35/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" levelingpitch="0" width="500" overlap="1" height="500">
+      <level predecode="1" width="500" preload="1" height="500"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="0" pannorth="0">
+      <start projection="4" tilt="-15.4338" pan="51.2933" fov="83.0914"/>
+      <flyin projection="9" tilt="-90" pan="0" fov="170"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max scaletofit="1" fovstereographic="270" tilt="90" fovfisheye="360" pan="360" fov="120"/>
+    </view>
+    <userdata datetime="2026-11-09 12:282026" author="" tags="Photos_360_New" nodeid="node35" copyright="" latitude="50.021196" longitude="-79.705678" title="Photo 7" source="" customnodeid="" comment="" description="" info="" altitude="324.52" heading="0"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label border="1" wordwrap="1" borderalpha="1" textalpha="1" bordercolor="0x000000" backgroundcolor="0xffffff" borderradius="1" enabled="1" background="1" width="180" height="20" backgroundalpha="1" textcolor="0x000000"/>
+      <polystyle borderalpha="1" mode="0" bordercolor="0x0000ff" handcursor="1" backgroundcolor="0x0000ff" backgroundalpha="0.25098"/>
+      <hotspot id="Photo_05" distance="53.7309" url="{node32}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 5" distance3D="234.316" tilt="-34.08" description="" target="" pan="-80.45" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_06" distance="52.817" url="{node33}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 6" distance3D="234.316" tilt="-46.37" description="" target="" pan="-144.57" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_04" distance="694286" url="{node9}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 4" distance3D="234.316" tilt="-42.77" description="" target="" pan="-29.38" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_03" distance="694308" url="{node7}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 3" distance3D="234.316" tilt="-30.82" description="" target="" pan="-319.26" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_01" distance="694282" url="{node11}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 1" distance3D="234.316" tilt="-22.13" description="" target="" pan="-300.01" fov="10" customimageheight="40"/>
+      <hotspot id="Photo_02" distance="694215" url="{node3}" use3D="0" customimagewidth="41" customimage="media/360.png" skinid="ht_node" title="Photo 2" distance3D="234.316" tilt="-13.85" description="" target="" pan="-320.57" fov="10" customimageheight="40"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="20" blendcolor="0x000000" zoomin="0" softedge="0" enabled="1" zoomout="0" type="crossdissolve" zoomoutpause="1" zoomspeed="2"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control hideabout="0" lockedmouse="0" invertwheel="0" invertcontrol="1" simulatemass="1" dblclickfullscreen="0" lockedkeyboard="0" contextprojections="0" lockedwheel="0" lockedkeyboardzoom="0" rubberband="0" sensitivity="8" speedwheel="1" contextfullscreen="1"/>
+  </panorama>
+  <masternode>
+    <userdata datetime="" author="" tags="" nodeid="master" copyright="" latitude="" longitude="" title="" source="" customnodeid="" comment="" description="" info="" heading="0"/>
+  </masternode>
+</tour>
